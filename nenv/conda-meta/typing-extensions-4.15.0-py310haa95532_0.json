@@ -1,0 +1,32 @@
+{
+  "name": "typing-extensions",
+  "version": "4.15.0",
+  "build": "py310haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "typing-extensions-4.15.0-py310haa95532_0.conda",
+  "md5": "d44d4c9f77bd7c6363acebf960121848",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/typing-extensions-4.15.0-py310haa95532_0.conda",
+  "sha256": "77937d843028ea70e690ae3dfaf278393dbd98a4945961827b4bc295b76ddd2a",
+  "depends": [
+    "python >=3.10,<3.11.0a0",
+    "typing_extensions 4.15.0 py310haa95532_0"
+  ],
+  "constrains": [],
+  "license": "PSF-2.0",
+  "timestamp": 1756281344000,
+  "size": 12330,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\mayur\\anaconda3\\pkgs\\typing-extensions-4.15.0-py310haa95532_0.conda",
+  "extracted_package_dir": "C:\\Users\\mayur\\anaconda3\\pkgs\\typing-extensions-4.15.0-py310haa95532_0",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "C:\\Users\\mayur\\anaconda3\\pkgs\\typing-extensions-4.15.0-py310haa95532_0",
+    "type": 1
+  }
+}

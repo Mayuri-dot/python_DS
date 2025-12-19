@@ -1,0 +1,14 @@
+{
+ "argv": [
+  "C:/Users/mayur/DataScience_Bootcamp/Python/nenv\\python.exe",
+  "-m",
+  "ipykernel_launcher",
+  "-f",
+  "{connection_file}"
+ ],
+ "display_name": "Python 3 (ipykernel)",
+ "language": "python",
+ "metadata": {
+  "debugger": true
+ }
+}

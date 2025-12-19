@@ -1,0 +1,766 @@
+{
+  "name": "jupyter_client",
+  "version": "8.6.3",
+  "build": "py310haa95532_1",
+  "build_number": 1,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "jupyter_client-8.6.3-py310haa95532_1.conda",
+  "md5": "d54fb02230330a91542ae51a157959b2",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/jupyter_client-8.6.3-py310haa95532_1.conda",
+  "sha256": "30765806ae9a76b36a5fa9fc8ff5547127635654797efbf15e44da8c888c6945",
+  "depends": [
+    "jupyter_core >=4.12,!=5.0.*",
+    "python >=3.10,<3.11.0a0",
+    "python-dateutil >=2.8.2",
+    "pyzmq >=23.0",
+    "tornado >=6.2",
+    "traitlets >=5.3"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1762943274000,
+  "size": 212337,
+  "requested_spec": "None",
+  "package_tarball_full_path": "C:\\Users\\mayur\\anaconda3\\pkgs\\jupyter_client-8.6.3-py310haa95532_1.conda",
+  "extracted_package_dir": "C:\\Users\\mayur\\anaconda3\\pkgs\\jupyter_client-8.6.3-py310haa95532_1",
+  "files": [
+    "Lib/site-packages/jupyter_client-8.6.3.dist-info/INSTALLER",
+    "Lib/site-packages/jupyter_client-8.6.3.dist-info/METADATA",
+    "Lib/site-packages/jupyter_client-8.6.3.dist-info/RECORD",
+    "Lib/site-packages/jupyter_client-8.6.3.dist-info/REQUESTED",
+    "Lib/site-packages/jupyter_client-8.6.3.dist-info/WHEEL",
+    "Lib/site-packages/jupyter_client-8.6.3.dist-info/direct_url.json",
+    "Lib/site-packages/jupyter_client-8.6.3.dist-info/entry_points.txt",
+    "Lib/site-packages/jupyter_client-8.6.3.dist-info/licenses/LICENSE",
+    "Lib/site-packages/jupyter_client/__init__.py",
+    "Lib/site-packages/jupyter_client/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/_version.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/adapter.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/channels.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/channelsabc.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/client.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/clientabc.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/connect.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/consoleapp.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/jsonutil.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/kernelapp.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/kernelspec.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/kernelspecapp.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/launcher.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/localinterfaces.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/manager.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/managerabc.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/multikernelmanager.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/restarter.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/runapp.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/session.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/threaded.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/utils.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/__pycache__/win_interrupt.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/_version.py",
+    "Lib/site-packages/jupyter_client/adapter.py",
+    "Lib/site-packages/jupyter_client/asynchronous/__init__.py",
+    "Lib/site-packages/jupyter_client/asynchronous/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/asynchronous/__pycache__/client.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/asynchronous/client.py",
+    "Lib/site-packages/jupyter_client/blocking/__init__.py",
+    "Lib/site-packages/jupyter_client/blocking/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/blocking/__pycache__/client.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/blocking/client.py",
+    "Lib/site-packages/jupyter_client/channels.py",
+    "Lib/site-packages/jupyter_client/channelsabc.py",
+    "Lib/site-packages/jupyter_client/client.py",
+    "Lib/site-packages/jupyter_client/clientabc.py",
+    "Lib/site-packages/jupyter_client/connect.py",
+    "Lib/site-packages/jupyter_client/consoleapp.py",
+    "Lib/site-packages/jupyter_client/ioloop/__init__.py",
+    "Lib/site-packages/jupyter_client/ioloop/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/ioloop/__pycache__/manager.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/ioloop/__pycache__/restarter.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/ioloop/manager.py",
+    "Lib/site-packages/jupyter_client/ioloop/restarter.py",
+    "Lib/site-packages/jupyter_client/jsonutil.py",
+    "Lib/site-packages/jupyter_client/kernelapp.py",
+    "Lib/site-packages/jupyter_client/kernelspec.py",
+    "Lib/site-packages/jupyter_client/kernelspecapp.py",
+    "Lib/site-packages/jupyter_client/launcher.py",
+    "Lib/site-packages/jupyter_client/localinterfaces.py",
+    "Lib/site-packages/jupyter_client/manager.py",
+    "Lib/site-packages/jupyter_client/managerabc.py",
+    "Lib/site-packages/jupyter_client/multikernelmanager.py",
+    "Lib/site-packages/jupyter_client/provisioning/__init__.py",
+    "Lib/site-packages/jupyter_client/provisioning/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/provisioning/__pycache__/factory.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/provisioning/__pycache__/local_provisioner.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/provisioning/__pycache__/provisioner_base.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/provisioning/factory.py",
+    "Lib/site-packages/jupyter_client/provisioning/local_provisioner.py",
+    "Lib/site-packages/jupyter_client/provisioning/provisioner_base.py",
+    "Lib/site-packages/jupyter_client/py.typed",
+    "Lib/site-packages/jupyter_client/restarter.py",
+    "Lib/site-packages/jupyter_client/runapp.py",
+    "Lib/site-packages/jupyter_client/session.py",
+    "Lib/site-packages/jupyter_client/ssh/__init__.py",
+    "Lib/site-packages/jupyter_client/ssh/__pycache__/__init__.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/ssh/__pycache__/forward.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/ssh/__pycache__/tunnel.cpython-310.pyc",
+    "Lib/site-packages/jupyter_client/ssh/forward.py",
+    "Lib/site-packages/jupyter_client/ssh/tunnel.py",
+    "Lib/site-packages/jupyter_client/threaded.py",
+    "Lib/site-packages/jupyter_client/utils.py",
+    "Lib/site-packages/jupyter_client/win_interrupt.py",
+    "Scripts/jupyter-kernel-script.py",
+    "Scripts/jupyter-kernel.exe",
+    "Scripts/jupyter-kernelspec-script.py",
+    "Scripts/jupyter-kernelspec.exe",
+    "Scripts/jupyter-run-script.py",
+    "Scripts/jupyter-run.exe"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/jupyter_client-8.6.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client-8.6.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "79323c6f0e9474b50818f54035dd5dcb992f6b4464590bf9918e8f3465957b47",
+        "size_in_bytes": 8311,
+        "sha256_in_prefix": "79323c6f0e9474b50818f54035dd5dcb992f6b4464590bf9918e8f3465957b47"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client-8.6.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "892658f8730589a28117f50847c73e25fc8d71977697819ce58d55daf55680c7",
+        "size_in_bytes": 6703,
+        "sha256_in_prefix": "892658f8730589a28117f50847c73e25fc8d71977697819ce58d55daf55680c7"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client-8.6.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client-8.6.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "aad0b0a12256807936d52d4a6f88a1773236ae527564a688bab4e3fe780e8724",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "aad0b0a12256807936d52d4a6f88a1773236ae527564a688bab4e3fe780e8724"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client-8.6.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "b8774120164da2e626e07de9da6175376212e2c633ccdb747dc6c7ab6186432b",
+        "size_in_bytes": 92,
+        "sha256_in_prefix": "b8774120164da2e626e07de9da6175376212e2c633ccdb747dc6c7ab6186432b"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client-8.6.3.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "8f5ca257a23173675601bfcedac575a74d356770be095f5c6527dd6b746fa2aa",
+        "size_in_bytes": 307,
+        "sha256_in_prefix": "8f5ca257a23173675601bfcedac575a74d356770be095f5c6527dd6b746fa2aa"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client-8.6.3.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "5ca74e4d2eeb9330b0d129c25f874d3544a13413bc62ae8d367819100d095072",
+        "size_in_bytes": 1588,
+        "sha256_in_prefix": "5ca74e4d2eeb9330b0d129c25f874d3544a13413bc62ae8d367819100d095072"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0f63fdf2dd8eb4712746713c33d31305a43dab323f649a8bcdfc40599cbf5d52",
+        "size_in_bytes": 539,
+        "sha256_in_prefix": "0f63fdf2dd8eb4712746713c33d31305a43dab323f649a8bcdfc40599cbf5d52"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d721ce04dca8e2dd138fe8f18a0e362f4957bccc6af45a876fff4b74e55bcba5",
+        "size_in_bytes": 800,
+        "sha256_in_prefix": "d721ce04dca8e2dd138fe8f18a0e362f4957bccc6af45a876fff4b74e55bcba5"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/_version.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "a9cd9d3c27d2ecc023c3f0c46b7ecdd65bb3c838099bc23047be38e5eb1460aa",
+        "size_in_bytes": 771,
+        "sha256_in_prefix": "a9cd9d3c27d2ecc023c3f0c46b7ecdd65bb3c838099bc23047be38e5eb1460aa"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/adapter.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ba8143210c8e79c30d171e66bbf7d79a9956df3011b9a5af08b6587e7325a8ee",
+        "size_in_bytes": 11536,
+        "sha256_in_prefix": "ba8143210c8e79c30d171e66bbf7d79a9956df3011b9a5af08b6587e7325a8ee"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/channels.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "f2349b5e0b23662f07a10c3fc87b1cdba630cd3c8cbe2c4c209d967d27146236",
+        "size_in_bytes": 9773,
+        "sha256_in_prefix": "f2349b5e0b23662f07a10c3fc87b1cdba630cd3c8cbe2c4c209d967d27146236"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/channelsabc.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "13af9d882bdf06cb82209ea68c3fe3b5342aca1e7e1c3a3d7d7dc8f1488b8535",
+        "size_in_bytes": 1895,
+        "sha256_in_prefix": "13af9d882bdf06cb82209ea68c3fe3b5342aca1e7e1c3a3d7d7dc8f1488b8535"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/client.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "be601ff161335be310a759dfe4eeee9296948c64d5a01361e8498519e1c9e46a",
+        "size_in_bytes": 23799,
+        "sha256_in_prefix": "be601ff161335be310a759dfe4eeee9296948c64d5a01361e8498519e1c9e46a"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/clientabc.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "4859bd32ee6c12f1d7da7123e9124e1b45596b6ec3ae844e0cba1e17dc7d6afb",
+        "size_in_bytes": 3142,
+        "sha256_in_prefix": "4859bd32ee6c12f1d7da7123e9124e1b45596b6ec3ae844e0cba1e17dc7d6afb"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/connect.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "a5e5a3a13d2bdd01c9eda7f9e0e9afc58dbdd948c1538cbb0c5dd991bc50aadc",
+        "size_in_bytes": 21354,
+        "sha256_in_prefix": "a5e5a3a13d2bdd01c9eda7f9e0e9afc58dbdd948c1538cbb0c5dd991bc50aadc"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/consoleapp.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "109aecd99183ca4fe588ae1c70ee4cc67daadf4f2eb779968c6ad180e685a89b",
+        "size_in_bytes": 10085,
+        "sha256_in_prefix": "109aecd99183ca4fe588ae1c70ee4cc67daadf4f2eb779968c6ad180e685a89b"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/jsonutil.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "bfb574650b3f986e6dcab226882a65ea61d3453a5ca58b6c8a779a58aa3dd2f0",
+        "size_in_bytes": 4396,
+        "sha256_in_prefix": "bfb574650b3f986e6dcab226882a65ea61d3453a5ca58b6c8a779a58aa3dd2f0"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/kernelapp.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "f95cc7770250819c8b6b5133f3d215ed9fdbd36a4d3bafb3f64ef5ae89ca6b92",
+        "size_in_bytes": 3638,
+        "sha256_in_prefix": "f95cc7770250819c8b6b5133f3d215ed9fdbd36a4d3bafb3f64ef5ae89ca6b92"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/kernelspec.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "1bb1ef7000240cc138a1a095634b8ea1a44b3272bd050bc9999142b7341224fd",
+        "size_in_bytes": 13800,
+        "sha256_in_prefix": "1bb1ef7000240cc138a1a095634b8ea1a44b3272bd050bc9999142b7341224fd"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/kernelspecapp.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8c1c844d9977ab5d31c5d3cb7a880af3c957ba560e4d3026cbb1cbac2061174d",
+        "size_in_bytes": 10597,
+        "sha256_in_prefix": "8c1c844d9977ab5d31c5d3cb7a880af3c957ba560e4d3026cbb1cbac2061174d"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/launcher.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "f6085d3ea5e58e2f2377cd27ddb8d1ab72849084a9fd6e1ebceeee0f6ca0b70c",
+        "size_in_bytes": 3846,
+        "sha256_in_prefix": "f6085d3ea5e58e2f2377cd27ddb8d1ab72849084a9fd6e1ebceeee0f6ca0b70c"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/localinterfaces.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0b62023da895fafaef00730f2c65f16de1345bbeec98ee1f1a87f63e6205101c",
+        "size_in_bytes": 8285,
+        "sha256_in_prefix": "0b62023da895fafaef00730f2c65f16de1345bbeec98ee1f1a87f63e6205101c"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/manager.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "24515b05cf6e19e8ac81915a5ed4889933c3ca18cc5845bbe747a8bd9e26aae4",
+        "size_in_bytes": 24660,
+        "sha256_in_prefix": "24515b05cf6e19e8ac81915a5ed4889933c3ca18cc5845bbe747a8bd9e26aae4"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/managerabc.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "608ad4039ec3d977a9811b01f0a7a50880411fa5a432cc748b9036f450118763",
+        "size_in_bytes": 2051,
+        "sha256_in_prefix": "608ad4039ec3d977a9811b01f0a7a50880411fa5a432cc748b9036f450118763"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/multikernelmanager.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "391b714c89c1af16bf64f4312943b7c6e7c9ccc8bae8a57410ad7df39ca19a64",
+        "size_in_bytes": 20579,
+        "sha256_in_prefix": "391b714c89c1af16bf64f4312943b7c6e7c9ccc8bae8a57410ad7df39ca19a64"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/restarter.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "fca3988881159f0ce186b5dc55c15c6ac9d89b393037f2570067c41ed79079df",
+        "size_in_bytes": 4767,
+        "sha256_in_prefix": "fca3988881159f0ce186b5dc55c15c6ac9d89b393037f2570067c41ed79079df"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/runapp.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "354bfd9a535b8d4a0aeaf43d7b7d516927ca780a336be17fb50a0ad9566aa47e",
+        "size_in_bytes": 4065,
+        "sha256_in_prefix": "354bfd9a535b8d4a0aeaf43d7b7d516927ca780a336be17fb50a0ad9566aa47e"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/session.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "5475a3f8bb61fa1459b43ba75c258e89b6f8104030d6202bd35a8f2607db21ba",
+        "size_in_bytes": 32588,
+        "sha256_in_prefix": "5475a3f8bb61fa1459b43ba75c258e89b6f8104030d6202bd35a8f2607db21ba"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/threaded.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "dcdcfc2ac0aa32d1f0b81cd70f94068c2b438e932ca8495a73692f663d83f655",
+        "size_in_bytes": 11572,
+        "sha256_in_prefix": "dcdcfc2ac0aa32d1f0b81cd70f94068c2b438e932ca8495a73692f663d83f655"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/utils.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "19f17dc0f7bb8b56ea7cc40747de886ff33b9865b1699a2b9bde28a8eb3efe84",
+        "size_in_bytes": 2818,
+        "sha256_in_prefix": "19f17dc0f7bb8b56ea7cc40747de886ff33b9865b1699a2b9bde28a8eb3efe84"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/__pycache__/win_interrupt.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "0e4e6c6370a1d2a9dbe7ff91766604c41569834c7acf39cde730a85d4a72811d",
+        "size_in_bytes": 1518,
+        "sha256_in_prefix": "0e4e6c6370a1d2a9dbe7ff91766604c41569834c7acf39cde730a85d4a72811d"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/_version.py",
+        "path_type": "hardlink",
+        "sha256": "f743c455f995cb4d0c166474215bf1cda041b10bc1737ad5579208dce0c484ff",
+        "size_in_bytes": 577,
+        "sha256_in_prefix": "f743c455f995cb4d0c166474215bf1cda041b10bc1737ad5579208dce0c484ff"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/adapter.py",
+        "path_type": "hardlink",
+        "sha256": "155522044eb50a25a24bcb660b7b10dafd0de08218cfc4cfecfb7600084a1aac",
+        "size_in_bytes": 14381,
+        "sha256_in_prefix": "155522044eb50a25a24bcb660b7b10dafd0de08218cfc4cfecfb7600084a1aac"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/asynchronous/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1d09be7a67196ea31204f0023841ed2c75a9f4c4c7e0ca3f4e4e92b057406a8b",
+        "size_in_bytes": 46,
+        "sha256_in_prefix": "1d09be7a67196ea31204f0023841ed2c75a9f4c4c7e0ca3f4e4e92b057406a8b"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/asynchronous/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "ba01f1b60cb586b21440a65f2c5e5f856d574f79625edd1ab28be41f68a69e87",
+        "size_in_bytes": 198,
+        "sha256_in_prefix": "ba01f1b60cb586b21440a65f2c5e5f856d574f79625edd1ab28be41f68a69e87"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/asynchronous/__pycache__/client.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8fea3fccd073087bf136bbc2cce1e48926b77ebd6ede338c56c639f8eb26ee17",
+        "size_in_bytes": 2484,
+        "sha256_in_prefix": "8fea3fccd073087bf136bbc2cce1e48926b77ebd6ede338c56c639f8eb26ee17"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/asynchronous/client.py",
+        "path_type": "hardlink",
+        "sha256": "757482b29e616114ab61289f72aedce95c8ab546309f414b7796b8157808af62",
+        "size_in_bytes": 2870,
+        "sha256_in_prefix": "757482b29e616114ab61289f72aedce95c8ab546309f414b7796b8157808af62"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/blocking/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "338eae6eb4cff76b0a17922066df3fe8184cb7d0238eb78463ff3537882d4624",
+        "size_in_bytes": 49,
+        "sha256_in_prefix": "338eae6eb4cff76b0a17922066df3fe8184cb7d0238eb78463ff3537882d4624"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/blocking/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "97e9d364f5c99f6f04122c15b5fdb80a516a0f183d41219a12cd319f8d3401dd",
+        "size_in_bytes": 197,
+        "sha256_in_prefix": "97e9d364f5c99f6f04122c15b5fdb80a516a0f183d41219a12cd319f8d3401dd"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/blocking/__pycache__/client.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "81be03615da1d68d4b6409ae8071ef7c35511249b787bfc4e27bdb79aa87392c",
+        "size_in_bytes": 2270,
+        "sha256_in_prefix": "81be03615da1d68d4b6409ae8071ef7c35511249b787bfc4e27bdb79aa87392c"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/blocking/client.py",
+        "path_type": "hardlink",
+        "sha256": "98a239cb3dfebb5b75880cac9e64ab487e5af0716e6f0dd3dd7bf78357308367",
+        "size_in_bytes": 2742,
+        "sha256_in_prefix": "98a239cb3dfebb5b75880cac9e64ab487e5af0716e6f0dd3dd7bf78357308367"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/channels.py",
+        "path_type": "hardlink",
+        "sha256": "d0cac4ae743b21b51825973067b0a343386b6421eb37101604ecd31dca974b73",
+        "size_in_bytes": 10835,
+        "sha256_in_prefix": "d0cac4ae743b21b51825973067b0a343386b6421eb37101604ecd31dca974b73"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/channelsabc.py",
+        "path_type": "hardlink",
+        "sha256": "36cbf96fc297bd67839d5682454969a6172518f6e611cc6c94bc2ebd4440fca3",
+        "size_in_bytes": 1177,
+        "sha256_in_prefix": "36cbf96fc297bd67839d5682454969a6172518f6e611cc6c94bc2ebd4440fca3"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/client.py",
+        "path_type": "hardlink",
+        "sha256": "4f97e00900ec6745aa8f1949a34cc4d79bdfd6afa15238550e699bca0d396425",
+        "size_in_bytes": 30848,
+        "sha256_in_prefix": "4f97e00900ec6745aa8f1949a34cc4d79bdfd6afa15238550e699bca0d396425"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/clientabc.py",
+        "path_type": "hardlink",
+        "sha256": "0b9d115d9e6c08e7a6d57b5f39b35d0603af13331fd88b79685b413759f0cfab",
+        "size_in_bytes": 2776,
+        "sha256_in_prefix": "0b9d115d9e6c08e7a6d57b5f39b35d0603af13331fd88b79685b413759f0cfab"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/connect.py",
+        "path_type": "hardlink",
+        "sha256": "a02c1c1a4355c14d7ca9862ebb5a317a1213a968c6770c0044da83a75512e92f",
+        "size_in_bytes": 25340,
+        "sha256_in_prefix": "a02c1c1a4355c14d7ca9862ebb5a317a1213a968c6770c0044da83a75512e92f"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/consoleapp.py",
+        "path_type": "hardlink",
+        "sha256": "c95a3e356241bda5bedb5508e8d5e11cfa42cc5d7c90790688a23672dbe670f1",
+        "size_in_bytes": 13913,
+        "sha256_in_prefix": "c95a3e356241bda5bedb5508e8d5e11cfa42cc5d7c90790688a23672dbe670f1"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ioloop/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b30e5dea2db0866fb68bbeb0998d8f0bdd14d59e2ab244ca89e67aad66f9f59a",
+        "size_in_bytes": 214,
+        "sha256_in_prefix": "b30e5dea2db0866fb68bbeb0998d8f0bdd14d59e2ab244ca89e67aad66f9f59a"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ioloop/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "8aea80ab6680dbe7392e1d3957bcb533ecb490c0f6e287cfd564e0fead61ae41",
+        "size_in_bytes": 346,
+        "sha256_in_prefix": "8aea80ab6680dbe7392e1d3957bcb533ecb490c0f6e287cfd564e0fead61ae41"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ioloop/__pycache__/manager.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "60ff88484595d30810da37c2231ef89270b400fa2ba451b9fef922580d381e4f",
+        "size_in_bytes": 3523,
+        "sha256_in_prefix": "60ff88484595d30810da37c2231ef89270b400fa2ba451b9fef922580d381e4f"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ioloop/__pycache__/restarter.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "22ba2d43d1ae56229d57e533c5511840fb44b9b614c2bebccfe05d71337a2d84",
+        "size_in_bytes": 2938,
+        "sha256_in_prefix": "22ba2d43d1ae56229d57e533c5511840fb44b9b614c2bebccfe05d71337a2d84"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ioloop/manager.py",
+        "path_type": "hardlink",
+        "sha256": "bfebd5eb6277b2a5d096c285cf6c5c252c4e54093266b13ce2bddc35e612e795",
+        "size_in_bytes": 4162,
+        "sha256_in_prefix": "bfebd5eb6277b2a5d096c285cf6c5c252c4e54093266b13ce2bddc35e612e795"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ioloop/restarter.py",
+        "path_type": "hardlink",
+        "sha256": "f01025c825e3903080d90c41868f2107de3638d2d87ea93404f377899f3dbff7",
+        "size_in_bytes": 3906,
+        "sha256_in_prefix": "f01025c825e3903080d90c41868f2107de3638d2d87ea93404f377899f3dbff7"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/jsonutil.py",
+        "path_type": "hardlink",
+        "sha256": "3fe6882704665b20a5871446eff0af6022ab219956174a2c697553aae8741711",
+        "size_in_bytes": 6039,
+        "sha256_in_prefix": "3fe6882704665b20a5871446eff0af6022ab219956174a2c697553aae8741711"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/kernelapp.py",
+        "path_type": "hardlink",
+        "sha256": "d2216bd8f070592d7ca7a890f93212f1b98ab431fb85fc9c03e7636b5b74cb48",
+        "size_in_bytes": 2941,
+        "sha256_in_prefix": "d2216bd8f070592d7ca7a890f93212f1b98ab431fb85fc9c03e7636b5b74cb48"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/kernelspec.py",
+        "path_type": "hardlink",
+        "sha256": "0734a69f975c9e26f9d54e73c2d1d5ecc6ff47543144a8ed701d4625ccc56349",
+        "size_in_bytes": 15663,
+        "sha256_in_prefix": "0734a69f975c9e26f9d54e73c2d1d5ecc6ff47543144a8ed701d4625ccc56349"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/kernelspecapp.py",
+        "path_type": "hardlink",
+        "sha256": "2cdef98e0cc9a7d1e51c1b2abe6dccf63829cc89246a72f96d61ed9e2ce7617b",
+        "size_in_bytes": 12048,
+        "sha256_in_prefix": "2cdef98e0cc9a7d1e51c1b2abe6dccf63829cc89246a72f96d61ed9e2ce7617b"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/launcher.py",
+        "path_type": "hardlink",
+        "sha256": "3dd9b86f89fb803817a2e4b74a8388e5dd1bd6c40616daf97fd9ce3ed949e46f",
+        "size_in_bytes": 6443,
+        "sha256_in_prefix": "3dd9b86f89fb803817a2e4b74a8388e5dd1bd6c40616daf97fd9ce3ed949e46f"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/localinterfaces.py",
+        "path_type": "hardlink",
+        "sha256": "15c7615006bc8408cfee8a2d9849a5b10d4a10a70fb0188eece4c41bd33acccc",
+        "size_in_bytes": 9733,
+        "sha256_in_prefix": "15c7615006bc8408cfee8a2d9849a5b10d4a10a70fb0188eece4c41bd33acccc"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/manager.py",
+        "path_type": "hardlink",
+        "sha256": "1e71fc7b1dadc482770bed4d498f5921c26675406fff055526d5a54aaafbc526",
+        "size_in_bytes": 30322,
+        "sha256_in_prefix": "1e71fc7b1dadc482770bed4d498f5921c26675406fff055526d5a54aaafbc526"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/managerabc.py",
+        "path_type": "hardlink",
+        "sha256": "63dd6aee22586062682d0adbbbde3be80bf3407c9448723007ed335561800f7b",
+        "size_in_bytes": 1490,
+        "sha256_in_prefix": "63dd6aee22586062682d0adbbbde3be80bf3407c9448723007ed335561800f7b"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/multikernelmanager.py",
+        "path_type": "hardlink",
+        "sha256": "5fa7d9025a3044f69079c861d30c65234a57ec4b1c1d28a12abd330c6700c04c",
+        "size_in_bytes": 22601,
+        "sha256_in_prefix": "5fa7d9025a3044f69079c861d30c65234a57ec4b1c1d28a12abd330c6700c04c"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/provisioning/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "2b626df93131626854923ab4d0701d1392a13726a919d30527fa8b2dc9299c46",
+        "size_in_bytes": 170,
+        "sha256_in_prefix": "2b626df93131626854923ab4d0701d1392a13726a919d30527fa8b2dc9299c46"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/provisioning/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "45fc03905f82c971e59dc54e66888d9adcc6ae67de9fe9827ff6dc58644e3eca",
+        "size_in_bytes": 326,
+        "sha256_in_prefix": "45fc03905f82c971e59dc54e66888d9adcc6ae67de9fe9827ff6dc58644e3eca"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/provisioning/__pycache__/factory.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "67d470ccd65cdbc09f08b216d71eac0a4336da74bbb7cc7386e07e9305e0e091",
+        "size_in_bytes": 8264,
+        "sha256_in_prefix": "67d470ccd65cdbc09f08b216d71eac0a4336da74bbb7cc7386e07e9305e0e091"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/provisioning/__pycache__/local_provisioner.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d9064279fc52c35bb7966bd11b4b2926453fe0ca9997be51bf0f336c91bf5b65",
+        "size_in_bytes": 7335,
+        "sha256_in_prefix": "d9064279fc52c35bb7966bd11b4b2926453fe0ca9997be51bf0f336c91bf5b65"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/provisioning/__pycache__/provisioner_base.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "39d3c3efd49d952ba669a08341b4272cfb5551a0a728f52eb51165e795be0e05",
+        "size_in_bytes": 10755,
+        "sha256_in_prefix": "39d3c3efd49d952ba669a08341b4272cfb5551a0a728f52eb51165e795be0e05"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/provisioning/factory.py",
+        "path_type": "hardlink",
+        "sha256": "35a4a5e5b6db5da832bb52aad3bce5ad5ba098ad9f8a4c8a0e408288dbd3cbf3",
+        "size_in_bytes": 9651,
+        "sha256_in_prefix": "35a4a5e5b6db5da832bb52aad3bce5ad5ba098ad9f8a4c8a0e408288dbd3cbf3"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/provisioning/local_provisioner.py",
+        "path_type": "hardlink",
+        "sha256": "609e99f5db03af566d648b05544cc3823592f7cab3c2b021a720aa2220743993",
+        "size_in_bytes": 10055,
+        "sha256_in_prefix": "609e99f5db03af566d648b05544cc3823592f7cab3c2b021a720aa2220743993"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/provisioning/provisioner_base.py",
+        "path_type": "hardlink",
+        "sha256": "c0602bbbbc98a9aa6b5b0973e3705489a140626af9acafc4e1fc21996c8664af",
+        "size_in_bytes": 9970,
+        "sha256_in_prefix": "c0602bbbbc98a9aa6b5b0973e3705489a140626af9acafc4e1fc21996c8664af"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/restarter.py",
+        "path_type": "hardlink",
+        "sha256": "0956d76b53a533c48f9a40efa5f1fd56069abef11c0598dbf2586d4ea5c8a54f",
+        "size_in_bytes": 5852,
+        "sha256_in_prefix": "0956d76b53a533c48f9a40efa5f1fd56069abef11c0598dbf2586d4ea5c8a54f"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/runapp.py",
+        "path_type": "hardlink",
+        "sha256": "7276cab1730f4b0f77bdfb41101a45ca9f683f3a6bfc06526e62701c78477573",
+        "size_in_bytes": 4684,
+        "sha256_in_prefix": "7276cab1730f4b0f77bdfb41101a45ca9f683f3a6bfc06526e62701c78477573"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/session.py",
+        "path_type": "hardlink",
+        "sha256": "086b2644a4ecce062a1f0723bffb24cec80b503e9401c2604f61441830309f88",
+        "size_in_bytes": 37774,
+        "sha256_in_prefix": "086b2644a4ecce062a1f0723bffb24cec80b503e9401c2604f61441830309f88"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ssh/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f3bf12541e5f6e19df767f022292797d55f151142febe18dc29e9981bb9b8bed",
+        "size_in_bytes": 30,
+        "sha256_in_prefix": "f3bf12541e5f6e19df767f022292797d55f151142febe18dc29e9981bb9b8bed"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ssh/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "43beb8a2808a5b0cd94f246f5086da17591f677e60f2484fc4cafba6d260e53c",
+        "size_in_bytes": 164,
+        "sha256_in_prefix": "43beb8a2808a5b0cd94f246f5086da17591f677e60f2484fc4cafba6d260e53c"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ssh/__pycache__/forward.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a97175052711226bf0b2dc62bb6e3a96f732b7e126026691c5d6b2e5351a9f2",
+        "size_in_bytes": 2488,
+        "sha256_in_prefix": "4a97175052711226bf0b2dc62bb6e3a96f732b7e126026691c5d6b2e5351a9f2"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ssh/__pycache__/tunnel.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "1b43da3426ae63623c80f2f6d22f0da02a79e9e391ab5b886644ba3f688c828e",
+        "size_in_bytes": 11648,
+        "sha256_in_prefix": "1b43da3426ae63623c80f2f6d22f0da02a79e9e391ab5b886644ba3f688c828e"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ssh/forward.py",
+        "path_type": "hardlink",
+        "sha256": "f256191caa7a2f762a0da01dc4bca1d40f1483f2fbb9fd6153e4790b5fd9d542",
+        "size_in_bytes": 3560,
+        "sha256_in_prefix": "f256191caa7a2f762a0da01dc4bca1d40f1483f2fbb9fd6153e4790b5fd9d542"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/ssh/tunnel.py",
+        "path_type": "hardlink",
+        "sha256": "31d8754e9fca2e7391d939dbd55759e07b882876a65f4eae982c7b676d00fcc7",
+        "size_in_bytes": 13795,
+        "sha256_in_prefix": "31d8754e9fca2e7391d939dbd55759e07b882876a65f4eae982c7b676d00fcc7"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/threaded.py",
+        "path_type": "hardlink",
+        "sha256": "9f35251174eef0e14ab3c924bce20d5b311a3f5838a10fe5461493284a763376",
+        "size_in_bytes": 11283,
+        "sha256_in_prefix": "9f35251174eef0e14ab3c924bce20d5b311a3f5838a10fe5461493284a763376"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/utils.py",
+        "path_type": "hardlink",
+        "sha256": "ca51bf3abab219a956ead16dfb71abb08381f1d39b69c99b31640e8915b1f461",
+        "size_in_bytes": 3178,
+        "sha256_in_prefix": "ca51bf3abab219a956ead16dfb71abb08381f1d39b69c99b31640e8915b1f461"
+      },
+      {
+        "_path": "Lib/site-packages/jupyter_client/win_interrupt.py",
+        "path_type": "hardlink",
+        "sha256": "fbc96acc188395bc78a33d1bfc383f383db4f5d489a18cf91219dbaa1ba88eb7",
+        "size_in_bytes": 1516,
+        "sha256_in_prefix": "fbc96acc188395bc78a33d1bfc383f383db4f5d489a18cf91219dbaa1ba88eb7"
+      },
+      {
+        "_path": "Scripts/jupyter-kernel-script.py",
+        "path_type": "hardlink",
+        "sha256": "c7f8182cb4655a73fc1e9b393b7e89f244a3f14f19ae0690552b1940b3ba4383",
+        "size_in_bytes": 218,
+        "sha256_in_prefix": "c7f8182cb4655a73fc1e9b393b7e89f244a3f14f19ae0690552b1940b3ba4383"
+      },
+      {
+        "_path": "Scripts/jupyter-kernel.exe",
+        "path_type": "hardlink",
+        "sha256": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059",
+        "size_in_bytes": 54032,
+        "sha256_in_prefix": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059"
+      },
+      {
+        "_path": "Scripts/jupyter-kernelspec-script.py",
+        "path_type": "hardlink",
+        "sha256": "2b35a9a64434893958bbcf5b1a84988b5c703a6e6ea23b0abfc715bf3ac526cf",
+        "size_in_bytes": 256,
+        "sha256_in_prefix": "2b35a9a64434893958bbcf5b1a84988b5c703a6e6ea23b0abfc715bf3ac526cf"
+      },
+      {
+        "_path": "Scripts/jupyter-kernelspec.exe",
+        "path_type": "hardlink",
+        "sha256": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059",
+        "size_in_bytes": 54032,
+        "sha256_in_prefix": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059"
+      },
+      {
+        "_path": "Scripts/jupyter-run-script.py",
+        "path_type": "hardlink",
+        "sha256": "be46a13301415d89eb6d48f772c6bb88c8765f7559355db3b093f0333962676f",
+        "size_in_bytes": 235,
+        "sha256_in_prefix": "be46a13301415d89eb6d48f772c6bb88c8765f7559355db3b093f0333962676f"
+      },
+      {
+        "_path": "Scripts/jupyter-run.exe",
+        "path_type": "hardlink",
+        "sha256": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059",
+        "size_in_bytes": 54032,
+        "sha256_in_prefix": "f24d102084620e54fe68d07f6e9169118b283f8d33d0c8f4b974c2e05a306059"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\mayur\\anaconda3\\pkgs\\jupyter_client-8.6.3-py310haa95532_1",
+    "type": 1
+  }
+}
